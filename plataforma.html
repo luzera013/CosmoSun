@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CosmoSun</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0b1220;
+    color:white;
+}
+
+header{
+    background:#111827;
+    padding:20px;
+    text-align:center;
+    border-bottom:2px solid #facc15;
+}
+
+header h1{
+    color:#facc15;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1f2937;
+    padding:20px;
+    border-radius:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#facc15;
+}
+
+.viabilidade{
+    text-align:center;
+    padding:30px;
+    background:#16a34a;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.viabilidade h2{
+    font-size:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#1f2937;
+}
+
+th,td{
+    padding:15px;
+    border:1px solid #374151;
+    text-align:left;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    color:#9ca3af;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>☀️ COSMOSUN</h1>
+    <p>Viabilidade de Energia Solar com dados NASA POWER API</p>
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h3>Irradiação Solar</h3>
+<p><strong>5,21 kWh/m²/dia</strong></p>
+</div>
+
+<div class="card">
+<h3>Economia Mensal</h3>
+<p><strong>R$ 282,45</strong></p>
+</div>
+
+<div class="card">
+<h3>Economia Anual</h3>
+<p><strong>R$ 3.389,40</strong></p>
+</div>
+
+<div class="card">
+<h3>Payback</h3>
+<p><strong>4,7 anos</strong></p>
+</div>
+
+</div>
+
+<div class="viabilidade">
+<h2>ALTA VIABILIDADE</h2>
+<p>Instalação de painéis solares recomendada</p>
+</div>
+
+<table>
+<tr>
+<th>Indicador</th>
+<th>Valor</th>
+</tr>
+
+<tr>
+<td>Cidade</td>
+<td>Embu das Artes - SP</td>
+</tr>
+
+<tr>
+<td>Consumo Médio</td>
+<td>420 kWh/mês</td>
+</tr>
+
+<tr>
+<td>Sistema Recomendado</td>
+<td>3,6 kWp</td>
+</tr>
+
+<tr>
+<td>Custo Estimado</td>
+<td>R$ 15.800</td>
+</tr>
+
+<tr>
+<td>Economia Anual</td>
+<td>R$ 3.389,40</td>
+</tr>
+
+<tr>
+<td>Tempo de Retorno</td>
+<td>4,7 anos</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+CosmoSun © 2026 | Dados simulados baseados na NASA POWER API
+</footer>
+
+</body>
+</html>
